@@ -1,6 +1,6 @@
 # E-commerce Returns & Refund Processing Engine
 
-Python service that loads order and return CSVs, validates each return, joins to orders, applies refund rules, and writes a per-return CSV report plus a JSON summary.
+Python service that loads order and return CSVs, validates each return, joins to orders, applies refund rules, and writes a per-return CSV report plus a JSON summary. Visual display of results can be done using dashboard.
 
 ## Requirements
 
